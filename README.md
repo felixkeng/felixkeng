@@ -96,8 +96,6 @@ Fast-learning and diligent Computer Science student at Sunway University, passio
 Explore my work on GitHub:
 
 - [YouTube Watch History Analyzer](https://github.com/felixkeng/youtube-history-analyzer)
-- [Leveraged ETF Strategies](https://github.com/felixkeng/LeveragedEtfStrategies)
-- [Stock Market Analysis](https://github.com/felixkeng/Stock-analysis)
 
 ---
 
