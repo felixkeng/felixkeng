@@ -91,15 +91,6 @@ Fast-learning and diligent Computer Science student at Sunway University, passio
 
 ---
 
-### 💼 Experience
-
-#### Internship – Experian (Software Engineer)
-- Developed and enhanced context-aware LLM applications using RAG for project discovery in InnerGuide.
-- Built Python and Java solutions with REST API integration for high- and low-level project insights.
-- Contributed to InnerGuide 1 Pro & Ultra, enabling efficient retrieval, summarization, and analysis of Innersource repositories.
-
----
-
 ### 🚀 Projects
 
 #### DataFusion: Real-Time Financial Analytics Dashboard
