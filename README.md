@@ -93,20 +93,11 @@ Fast-learning and diligent Computer Science student at Sunway University, passio
 
 ### 🚀 Projects
 
-#### DataFusion: Real-Time Financial Analytics Dashboard
-- Processed real-time stock data using yfinance, with data cleaning and optimization via Pandas/NumPy.
-- Created Matplotlib visualizations to highlight market trends for faster decision-making.
-- Leveraged LLMs for actionable financial insights.
+Explore my work on GitHub:
 
-#### YouTube Watch History Analyzer
-- Built a full-stack tool analyzing 20,000+ YouTube videos, categorizing them into 21 topics.
-- Parsed Google Takeout HTML with BeautifulSoup for ETL processes.
-- Developed interactive Chart.js dashboards and integrated a Flask API for uploads and insights.
-
-#### AI Chatbot for Retail Customer
-- Created Python/Jupyter-based LLM chatbots with RAG for context-aware responses.
-- Tuned model parameters (temperature, tokens, prompts) for accuracy and creativity.
-- Trained domain-specific assistants on custom retail datasets.
+- [YouTube Watch History Analyzer](https://github.com/felixkeng/youtube-history-analyzer)
+- [Leveraged ETF Strategies](https://github.com/felixkeng/LeveragedEtfStrategies)
+- [Stock Market Analysis](https://github.com/felixkeng/Stock-analysis)
 
 ---
 
