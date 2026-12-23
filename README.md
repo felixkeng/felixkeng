@@ -1,6 +1,6 @@
 # Hi 👋, I'm Felix Keng
 
-## A Computer Science & Data Science Student from Malaysia 🇲🇾
+## A Computer Science & Data Science Student from United States
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif" alt="Coding GIF" width="400">
@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-Fast-learning and diligent Computer Science student at Sunway University, passionate about Data Science, analytics, and software development. Experienced in building full-stack applications, data visualizations, and context-aware AI solutions. Eager to contribute technical and problem-solving skills to innovative projects.
+Fast-learning and diligent Computer Science student at San Jose State University, passionate about Data Science, analytics, and software development. Experienced in building full-stack applications, data visualizations, and context-aware AI solutions. Eager to contribute technical and problem-solving skills to innovative projects.
 
 ---
 
